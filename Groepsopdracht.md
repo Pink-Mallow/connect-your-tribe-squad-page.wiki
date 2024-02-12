@@ -1,8 +1,8 @@
 # Leden 
 De leden van mijn groepje zijn:
-* Akiko 
-* Lemuel
-* Robby
+* Akiko ☕ 
+* Lemuel 🏀 
+* Robby 😎 
 * Inez (Ik 😄 )
 
 # Team canvas
