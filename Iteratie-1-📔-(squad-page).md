@@ -1,5 +1,5 @@
 # Analyse 🔍 
-## Exact en Ambigue
+### Exact en Ambigue
 Wat houdt Exact en Ambigue in? Het zijn organisatiesystemen die je kunt gebruiken als je bijvoorbeeld veel data hebt. Dus je kunt bepaalde categoriën indelen in bepaalde onderwerpen.
 
 Bij **Exact** ga je wat preciezer te werk:
@@ -14,7 +14,7 @@ Bij **Ambigue** kun je meer dan één interpretatie hebben:
 * Doelgroep
 * Metafoor
 
-## WHOIS API
+### WHOIS API
 De data in WHOIS API voor elk **individueel** houdt in:
 * id
 * name
