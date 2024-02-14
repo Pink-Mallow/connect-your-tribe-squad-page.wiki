@@ -5,7 +5,7 @@ Maar eindelijk heb ik het opgelost. Ik moest anders gaan zoeken.
 # Schetsen 🎨 
 
 ### Oriëntatie schets
-Ik ben weer op Pinterest gegaan en zocht op **"cool name cards"**. Ik zag soort van bussines cards van bedrijven maar wel op een leuke/creatieve manier gemaakt. Ik kreeg weer inspiratie en ging verder kijken. Uiteindelijk heb ik 2 schetsen kunnen maken (die ik uiteindelijk in figma wil maken want het duurde te lang met inspiratie zoeken 😞) :
+Ik ben weer op Pinterest gegaan en zocht op **"cool name cards"**. Ik zag soort van bussines cards van bedrijven maar wel op een leuke/creatieve manier gemaakt. Ik kreeg weer inspiratie en ging verder kijken. Uiteindelijk heb ik 2 schetsen kunnen maken (die ik uiteindelijk in [Figma](https://www.figma.com/file/1OPaSrbToNslmS8ezEvqYN/squadpageS7?type=design&mode=design&t=5Clh4ymcjxmpGlzk-0) wil maken want het duurde te lang met inspiratie zoeken 😞) :
 ![IMG_20240213_230435_hdr~2](https://github.com/Einanas/connect-your-tribe-squad-page/assets/144671961/a91f7da8-712e-4501-8afc-572efd7fe08f)
 ![IMG_20240213_230522_hdr~2](https://github.com/Einanas/connect-your-tribe-squad-page/assets/144671961/bb651aba-f1fe-491f-827a-f8c901c957d4)
 
