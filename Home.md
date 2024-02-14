@@ -7,3 +7,5 @@ Taken:
 * Je hebt comments in je Node-code waarmee de code is uitgelegd
 * Je hebt comments in de EJS bestanden waarmee een loop en/of andere code is uitgelegd
 * Je hebt in de Readme bij 'Kenmerken' uitgelegd wat Node is, wat Express is en wat EJS doet
+
+2.5.3
