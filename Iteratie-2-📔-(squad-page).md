@@ -18,4 +18,7 @@ Voor die interactie knopje heeft Sanne mij een [linkje](https://codepen.io/shoof
 ### Breakdown schets 
 Met behulp van Sanne (docent) heb ik een basis breakdown schets gemaakt van de schets hierboven waarbij je de 'hele squad' kunt zien. Ik had hem om hulp gevraagd omdat ik onzeker was met hoe ik mijn schets kan vertalen in programmeertaal:
 
+![IMG_20240215_203410~2](https://github.com/Einanas/connect-your-tribe-squad-page/assets/144671961/efe78617-308c-4343-8b79-352b0bcc7ac6)
+
+
 
