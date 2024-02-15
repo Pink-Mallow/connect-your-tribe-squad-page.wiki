@@ -36,7 +36,7 @@ Dit zijn de dingen die ik moet/kan gebruiken voor de squad page die ik (en event
 # Schetsen 🎨 
 Met mijn groepje heeft iedereen geprobeerd wat schetsen te maken voor ideeën. Ikzelf kon geen inspiratie vinden. Ik heb dan geluisterd en gekeken wat mijn teamgenoten hebben gemaakt en het ze hebben leuke en creatieve ideeën. Vooral Akiko met het idee gebaseerd op het spel "Wie ben ik?".
 
-Ook heb ik even gekeken wat mijn squad hebben gemaakt om zelf wat ideeën inspiratie op te wekken maar het was niet gelukt dus ik besloot om thuis verder te zoeken.
+Ook heb ik even gekeken wat mijn squad hebben gemaakt om zelf wat ideeën inspiratie op te wekken maar het was niet gelukt dus ik besloot om eerst de informatie van vandaag te bezinken en later verder te zoeken.
 
 
 
