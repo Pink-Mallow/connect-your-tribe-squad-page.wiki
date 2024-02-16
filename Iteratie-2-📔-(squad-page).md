@@ -13,7 +13,7 @@ Ik ben weer op Pinterest gegaan en zocht op **"cool name cards"**. Ik zag soort 
 Ik heb een interactie getekend voor een filterknopje. Het was een random idee maar het leek mij grappig wegens de animatie (die hopelijk zal werken in de toekomst 🙏 )
 ![IMG_20240213_230453_hdr~2](https://github.com/Einanas/connect-your-tribe-squad-page/assets/144671961/31adb524-6774-45e6-90b1-8f00b9f26da8)
 
-Voor die interactie knopje heeft Sanne mij een [linkje](https://codepen.io/shooft/pen/wvoJmxy) gestuurd die ik kan gebruiken en toepassen.
+Voor die interactie knopje heeft Sanne mij een [linkje](https://codepen.io/shooft/pen/wvoJmxy) gestuurd die ik kan gebruiken, analyseren en toepassen.
 
 ### Breakdown schets 
 Met behulp van Sanne (docent) heb ik een basis breakdown schets gemaakt van de schets hierboven waarbij je de 'hele squad' kunt zien. Ik had hem om hulp gevraagd omdat ik onzeker was met hoe ik mijn schets kan vertalen in programmeertaal:
