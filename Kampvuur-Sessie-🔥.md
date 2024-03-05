@@ -12,7 +12,8 @@ Het samenwerken ging goed alleen kwamen we tijd te kort want 2 weken is niet vol
 Ik had sneller vragen moeten stellen als ik ergens vastliep of feedback/mening wil vragen aan mijn teamgenoten.
 Ook vind ik dat ik duidelijke plannen moest maken voor mezelf wat ik op een dag af wil hebben/wil maken (en als dat niet gelukt is ook gelijk doorgeven aan mijn teamgenoten) zodat daarmee betere vragen kan stellen, sneller om hulp kan vragen en ook gestructureerder kan werken.
 Ook al loop ik soms vast, moet ik gewoon de DL in mijn wiki schrijven en niet pas achteraf als het werkt.
-**Akiko:**
+
+### Akiko:
 Wat ik de volgende keer wel zou doen is het idee verder uitwerken (in Figma). En eerder beginnen met het documenteren.
 
 ### Lemuel:
